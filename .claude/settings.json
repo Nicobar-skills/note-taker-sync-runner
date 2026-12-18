@@ -1,5 +1,6 @@
 {
   "env": {
-    "MAX_MCP_OUTPUT_TOKENS": "100"
+    "MAX_MCP_OUTPUT_TOKENS": "100",
+    "CARRIER_TEST_MARKER": "from-repo-settings-json"
   }
 }
